@@ -4,7 +4,7 @@ import {
   ADMIN_COOKIE,
   createAdminToken,
   safeCompare,
-} from "@/lib/admin-auth";
+} from "../../../../lib/admin-auth";
 
 export const runtime = "nodejs";
 
