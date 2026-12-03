@@ -33,7 +33,7 @@ export async function GET() {
     }
 
     const response = await fetch(
-      `${supabaseUrl.replace(/\/$/, "")}/rest/v1/leads?select=id,name,email,service,budget,details,created_at&order=created_at.desc`,
+      `${supabaseUrl.replace(/\/$/, "")}/rest/v1/leads?select=id,name,email,service,budget,details,created_at,status&order=created_at.desc`,
       {
         headers: {
           apikey: supabaseKey,
