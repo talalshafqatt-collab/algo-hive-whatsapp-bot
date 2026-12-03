@@ -1,6 +1,6 @@
 
 import { NextResponse } from "next/server";
-import { getBotReply } from "@/lib/chatbot";
+import { getBotReply } from "../../../lib/chatbot";
 
 export async function POST(request) {
   try {
